@@ -41,6 +41,7 @@ code/
   playground.ipynb    # development notebook
   icp_warm_up/        # 3-D ICP object pose estimation (code + sample point clouds)
 results/              # maps and trajectory figures for datasets 20 and 21
+report/               # project report (PDF)
 data/                 # dataset location (not included, see data/README.md)
 ```
 
@@ -66,6 +67,10 @@ To run the 3-D ICP warm-up:
 cd code/icp_warm_up
 python test_icp.py
 ```
+
+## Report
+
+The problem formulation, technical approach, and the maps and trajectories for both datasets are written up in [`report/LiDAR_SLAM_Report.pdf`](report/LiDAR_SLAM_Report.pdf).
 
 ## Tech stack
 
