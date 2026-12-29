@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.zip
+
+# datasets are not redistributed (see data/README.md)
+data/*
+!data/README.md
